@@ -6,7 +6,7 @@ terraform_dir: "terraform"
 environment: "dev"
 adapter: "azure"
 platform_ref: "TM-threemavithana/infraflow"
-platform_sha: "be51718f06a2662099500a710e93e6e8201b4f1c"
+platform_sha: "77484547406bee062a58ab7a6c18b07d0ed45379"
 terraform_version: "1.10.4"
 security_controls:
   enforce_mandatory_scanners: true
