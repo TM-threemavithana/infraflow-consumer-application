@@ -3,10 +3,6 @@ name: "Application Services CI"
 on:
   pull_request:
     branches: [main]
-    paths:
-      - "terraform/**"
-      - "infraflow.config.yaml"
-      - ".github/workflows/infraflow-ci.yml"
   workflow_dispatch:
 
 permissions:
